@@ -1,0 +1,15 @@
+# Terraform working files
+.terraform/
+crash.log
+crash.*.log
+
+# State can hold secrets in plain text
+*.tfstate
+*.tfstate.*
+
+# Saved plans
+*.tfplan
+
+# Real settings (the .example file is still shared)
+*.tfvars
+*.tfvars.json
