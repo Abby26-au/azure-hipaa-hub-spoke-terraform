@@ -1,0 +1,6 @@
+# Copy this file to terraform.tfvars, then fill in your own values.
+subscription_id      = "00000000-0000-0000-0000-000000000000"
+yourname             = "abby1223"
+network_watcher_name = "NetworkWatcher_eastus2"
+network_watcher_rg   = "NetworkWatcherRG"
+test_vm_size         = "Standard_E2bs_v5"
