@@ -2,6 +2,8 @@
 
 A Terraform lab that keeps clinical and analytics workloads on separate networks and sends traffic leaving each one through Azure Firewall.
 
+**Video walkthrough:** [Watch the demo on Loom](https://www.loom.com/share/58106c14f7934923944b706a3acb4b57)
+
 **Tested result:** a server in the clinical network kept trying to reach the analytics network. The firewall logs recorded 115 denied entries for that path, while an approved update site was allowed.
 
 > This lab is HIPAA-**aligned**, not HIPAA-compliant. It covers some technical safeguards only. No patient data was used.
